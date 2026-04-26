@@ -1,0 +1,22 @@
+{
+  "vault": "/Users/operator/my-vault",
+  "date": "2026-04-13",
+  "score": 84,
+  "total": 95,
+  "grade": "B",
+  "checks": [
+    {"name": "Folder structure", "weight": 15, "status": "pass", "detail": "All required and optional folders present.", "items": []},
+    {"name": "Heartbeat staleness", "weight": 10, "status": "warn", "detail": "active-context.md is 5 days stale (>3 day threshold).", "items": []},
+    {"name": "Orphan notes", "weight": 10, "status": "warn", "detail": "3 orphan notes found.", "items": ["06-References/old-article-stub.md", "02-Areas/hobbies/half-written-note.md", "06-References/dump-from-chat.md"]},
+    {"name": "Broken wikilinks", "weight": 15, "status": "fail", "detail": "7 broken wikilinks (threshold 5).", "items": ["02-Areas/work/weekly-review.md -> [[Q1-okrs]]", "02-Areas/work/weekly-review.md -> [[team-roster-2025]]", "01-Doctrine/decision-log.md -> [[vendor-shortlist]]", "06-References/tools.md -> [[obsidian-plugin-list]]", "06-References/tools.md -> [[nvim-setup]]", "03-Experiments/ai-workflow.md -> [[claude-prompt-archive]]", "03-Experiments/ai-workflow.md -> [[ollama-benchmarks]]"]},
+    {"name": "Frontmatter compliance", "weight": 15, "status": "pass", "detail": "All project/experiment/reference notes compliant.", "items": []},
+    {"name": "Inbox bloat", "weight": 5, "status": "warn", "detail": "Inbox has 24 items (threshold 20). Process or archive.", "items": []},
+    {"name": "CLAUDE.md present", "weight": 10, "status": "pass", "detail": "Root CLAUDE.md present.", "items": []},
+    {"name": "Skill directory", "weight": 5, "status": "pass", "detail": "6 skill(s) registered.", "items": []},
+    {"name": "Memory hygiene", "weight": 10, "status": "pass", "detail": "applied-lessons.md updated 11 days ago.", "items": []}
+  ],
+  "folder_counts": {
+    "00-Inbox": 24, "01-Doctrine": 6, "02-Areas": 31, "03-Experiments": 4,
+    "04-Context": 3, "05-People": 12, "06-References": 48, "07-Archive": 67, "08-Claude": 14
+  }
+}
